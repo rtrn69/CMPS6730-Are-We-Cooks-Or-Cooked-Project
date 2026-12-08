@@ -101,19 +101,4 @@ Section 8 writes these to `figures/` in the data folder:
 
 Section 7 also writes `annotation/ratings_merged.csv` and `annotation/annotation_results.csv`.
 
-## Current results
-
-From the final run, with annotator A only:
-
-| Method | P@3 | 95% CI | rating@3 |
-|---|---|---|---|
-| lm_rerank | 0.683 | 0.59 to 0.77 | 1.033 |
-| word2vec | 0.656 | 0.57 to 0.74 | 1.039 |
-| lm_only | 0.578 | 0.49 to 0.67 | 0.856 |
-| w2v_contextual | 0.556 | 0.45 to 0.66 | 0.889 |
-| assoc_rules_context | 0.161 | 0.11 to 0.22 | 0.233 |
-| word2vec_cuisine | 0.122 | 0.07 to 0.18 | 0.161 |
-
-The top four methods are not clearly separated, and recipe-blind Word2Vec is as good as the best context-aware method. 
-
 The full write-up is in `Ingredient substitution report.docx`.
