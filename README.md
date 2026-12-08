@@ -1,4 +1,4 @@
-# CMPS6730 Project: Are We Cooks Or Cooked Project 
+# CMPS6730 Project: Are We Cooks Or Cooked
 By Tony Tanprasertkut and Martin Rosales
 
 # Contextual ingredient substitution
