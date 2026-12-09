@@ -1,0 +1,731 @@
+item_id,case_id,candidate,methods,best_rank,rating_A,gold,acceptable
+c001-01,c001,egg white,word2vec_cuisine,1,0,0.0,0.0
+c001-02,c001,milk,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c001-03,c001,shortening,assoc_rules_context;lm_rerank,1,1,1.0,1.0
+c001-04,c001,baking soda,assoc_rules_context,3,0,0.0,0.0
+c001-05,c001,oleo,lm_rerank;word2vec,1,2,2.0,1.0
+c001-06,c001,unsalted cashew,word2vec_cuisine,2,0,0.0,0.0
+c001-07,c001,cream,w2v_contextual;word2vec,3,0,0.0,0.0
+c001-08,c001,half-and-half,lm_only,2,0,0.0,0.0
+c001-09,c001,baking powder,assoc_rules_context,2,0,0.0,0.0
+c001-10,c001,light cream,w2v_contextual,2,0,0.0,0.0
+c001-11,c001,buttermilk,lm_only,3,0,0.0,0.0
+c001-12,c001,spaghetti,word2vec_cuisine,3,0,0.0,0.0
+c001-13,c001,ghee,lm_only,1,2,2.0,1.0
+c002-01,c002,milk,w2v_contextual;word2vec;word2vec_cuisine,1,0,0.0,0.0
+c002-02,c002,heavy cream,word2vec_cuisine,3,0,0.0,0.0
+c002-03,c002,egg yolk,word2vec_cuisine,2,0,0.0,0.0
+c002-04,c002,margarine,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c002-05,c002,semisweet chocolate,lm_only,2,0,0.0,0.0
+c002-06,c002,shortening,assoc_rules_context;lm_only;lm_rerank,1,1,1.0,1.0
+c002-07,c002,baking powder,assoc_rules_context,3,0,0.0,0.0
+c002-08,c002,oleo,lm_rerank;w2v_contextual;word2vec,2,1,1.0,1.0
+c003-01,c003,margarine,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c003-02,c003,milk,lm_rerank;word2vec,2,0,0.0,0.0
+c003-03,c003,half-and-half,lm_only,2,1,1.0,1.0
+c003-04,c003,unbleached all-purpose flour,lm_only,3,0,0.0,0.0
+c003-05,c003,all-purpose flour,word2vec_cuisine,2,0,0.0,0.0
+c003-06,c003,light cream,w2v_contextual,3,1,1.0,1.0
+c003-07,c003,oleo,lm_rerank;word2vec,2,2,2.0,1.0
+c003-08,c003,powdered sugar,word2vec_cuisine,3,0,0.0,0.0
+c003-09,c003,flour,word2vec_cuisine,1,0,0.0,0.0
+c003-10,c003,cream,w2v_contextual,2,1,1.0,1.0
+c003-11,c003,shortening,assoc_rules_context,1,1,1.0,1.0
+c003-12,c003,baking powder,assoc_rules_context,3,0,0.0,0.0
+c004-01,c004,egg,w2v_contextual,2,0,0.0,0.0
+c004-02,c004,cream,lm_rerank;word2vec,3,1,1.0,1.0
+c004-03,c004,light cream,w2v_contextual,3,0,0.0,0.0
+c004-04,c004,shortening,assoc_rules_context,1,1,1.0,1.0
+c004-05,c004,baking powder,assoc_rules_context,3,0,0.0,0.0
+c004-06,c004,oleo,lm_rerank;word2vec,2,2,2.0,1.0
+c004-07,c004,canola oil,lm_only,1,1,1.0,1.0
+c004-08,c004,ketchup,word2vec_cuisine,1,0,0.0,0.0
+c004-09,c004,margarine,assoc_rules_context;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c004-10,c004,panko breadcrumb,word2vec_cuisine,2,0,0.0,0.0
+c004-11,c004,worcestershire sauce,word2vec_cuisine,3,0,0.0,0.0
+c004-12,c004,vegetable oil,lm_only,2,1,1.0,1.0
+c004-13,c004,olive oil,lm_only,3,1,1.0,1.0
+c005-01,c005,ham,assoc_rules_context,3,0,0.0,0.0
+c005-02,c005,frozen,w2v_contextual,3,0,0.0,0.0
+c005-03,c005,tarragon,word2vec_cuisine,1,0,0.0,0.0
+c005-04,c005,half-and-half,lm_only,3,1,1.0,1.0
+c005-05,c005,chip,w2v_contextual;word2vec,2,0,0.0,0.0
+c005-06,c005,cheddar cheese,assoc_rules_context;lm_rerank;w2v_contextual;word2vec_cuisine,1,0,0.0,0.0
+c005-07,c005,plain yogurt,lm_only,2,2,2.0,1.0
+c005-08,c005,swiss cheese,assoc_rules_context,2,0,0.0,0.0
+c005-09,c005,milk,word2vec,3,1,1.0,1.0
+c005-10,c005,cream cheese,lm_rerank;word2vec,1,1,1.0,1.0
+c005-11,c005,monterey jack cheese,lm_rerank,3,0,0.0,0.0
+c005-12,c005,parmesan cheese,lm_only,1,0,0.0,0.0
+c005-13,c005,hard-boiled egg,word2vec_cuisine,2,0,0.0,0.0
+c006-01,c006,monterey jack cheese,w2v_contextual,1,0,0.0,0.0
+c006-02,c006,cheddar,w2v_contextual,3,0,0.0,0.0
+c006-03,c006,swiss cheese,assoc_rules_context,2,0,0.0,0.0
+c006-04,c006,milk,lm_rerank;word2vec,3,1,1.0,1.0
+c006-05,c006,tofu,word2vec_cuisine,3,0,0.0,0.0
+c006-06,c006,ro-tel tomato,word2vec_cuisine,2,0,0.0,0.0
+c006-07,c006,chip,w2v_contextual;word2vec,2,0,0.0,0.0
+c006-08,c006,ham,assoc_rules_context,3,0,0.0,0.0
+c006-09,c006,hash brown,word2vec_cuisine,1,0,0.0,0.0
+c006-10,c006,cream cheese,lm_only;lm_rerank;word2vec,1,1,1.0,1.0
+c006-11,c006,half-and-half,lm_only,2,1,1.0,1.0
+c006-12,c006,cheddar cheese,assoc_rules_context;lm_rerank,1,0,0.0,0.0
+c006-13,c006,enchilada sauce,lm_only,3,0,0.0,0.0
+c007-01,c007,cottage cheese,w2v_contextual,2,2,2.0,1.0
+c007-02,c007,swiss cheese,assoc_rules_context,2,0,0.0,0.0
+c007-03,c007,chip,word2vec,2,0,0.0,0.0
+c007-04,c007,cream cheese,lm_rerank;w2v_contextual;word2vec;word2vec_cuisine,1,1,1.0,1.0
+c007-05,c007,flour tortilla,word2vec_cuisine,2,0,0.0,0.0
+c007-06,c007,nonstick cooking spray,word2vec_cuisine,3,0,0.0,0.0
+c007-07,c007,heavy cream,lm_only,2,1,1.0,1.0
+c007-08,c007,ham,assoc_rules_context,3,0,0.0,0.0
+c007-09,c007,milk,lm_rerank;word2vec,3,0,0.0,0.0
+c007-10,c007,low-fat ricotta cheese,lm_only,1,2,2.0,1.0
+c007-11,c007,ricotta cheese,lm_only,3,2,2.0,1.0
+c007-12,c007,cheddar cheese,assoc_rules_context;lm_rerank;w2v_contextual,1,0,0.0,0.0
+c008-01,c008,cayenne pepper,lm_only,2,0,0.0,0.0
+c008-02,c008,cheddar cheese,assoc_rules_context;lm_rerank,1,0,0.0,0.0
+c008-03,c008,frozen,w2v_contextual,2,0,0.0,0.0
+c008-04,c008,cream cheese,lm_rerank;word2vec,1,1,1.0,1.0
+c008-05,c008,monterey jack cheese,lm_rerank,3,0,0.0,0.0
+c008-06,c008,milk,word2vec,3,0,0.0,0.0
+c008-07,c008,ham,assoc_rules_context,3,0,0.0,0.0
+c008-08,c008,container,w2v_contextual,3,0,0.0,0.0
+c008-09,c008,extra virgin olive oil,lm_only,1,0,0.0,0.0
+c008-10,c008,swiss cheese,assoc_rules_context,2,0,0.0,0.0
+c008-11,c008,half-and-half,lm_only,3,1,1.0,1.0
+c008-12,c008,chip,w2v_contextual;word2vec,1,0,0.0,0.0
+c009-01,c009,cooking oil,lm_rerank;w2v_contextual;word2vec,2,2,2.0,1.0
+c009-02,c009,corn oil,lm_rerank;w2v_contextual;word2vec,3,2,2.0,1.0
+c009-03,c009,olive oil,lm_only,1,2,2.0,1.0
+c009-04,c009,canola oil,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c009-05,c009,lemon rind,word2vec_cuisine,1,0,0.0,0.0
+c009-06,c009,water,assoc_rules_context,3,0,0.0,0.0
+c009-07,c009,sausage,assoc_rules_context,2,0,0.0,0.0
+c009-08,c009,ground allspice,word2vec_cuisine,3,0,0.0,0.0
+c009-09,c009,grapeseed oil,lm_only,3,2,2.0,1.0
+c009-10,c009,raisin,word2vec_cuisine,2,0,0.0,0.0
+c010-01,c010,corn oil,lm_rerank;w2v_contextual;word2vec,2,2,2.0,1.0
+c010-02,c010,water,assoc_rules_context,3,0,0.0,0.0
+c010-03,c010,olive oil,lm_only,3,2,2.0,1.0
+c010-04,c010,cooking oil,lm_rerank;w2v_contextual;word2vec,2,2,2.0,1.0
+c010-05,c010,sausage,assoc_rules_context,2,0,0.0,0.0
+c010-06,c010,canola oil,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec;word2vec_cuisine,1,2,2.0,1.0
+c010-07,c010,grapeseed oil,lm_only,2,2,2.0,1.0
+c010-08,c010,table salt,word2vec_cuisine,3,0,0.0,0.0
+c010-09,c010,dried sage,word2vec_cuisine,2,0,0.0,0.0
+c011-01,c011,water,assoc_rules_context,3,0,0.0,0.0
+c011-02,c011,red pepper,word2vec_cuisine,3,0,0.0,0.0
+c011-03,c011,sausage,assoc_rules_context,2,0,0.0,0.0
+c011-04,c011,egg white,word2vec_cuisine,2,0,0.0,0.0
+c011-05,c011,lean pork,word2vec_cuisine,1,0,0.0,0.0
+c011-06,c011,grapeseed oil,lm_only,2,2,2.0,1.0
+c011-07,c011,peanut oil,w2v_contextual,2,2,2.0,1.0
+c011-08,c011,corn oil,lm_rerank;w2v_contextual;word2vec,3,2,2.0,1.0
+c011-09,c011,cooking oil,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c011-10,c011,canola oil,assoc_rules_context;lm_only;lm_rerank;word2vec,1,2,2.0,1.0
+c012-01,c012,egg yolk,word2vec_cuisine,1,0,0.0,0.0
+c012-02,c012,corn oil,lm_rerank;w2v_contextual;word2vec,3,2,2.0,1.0
+c012-03,c012,olive oil,lm_only,2,2,2.0,1.0
+c012-04,c012,cooking oil,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c012-05,c012,water,assoc_rules_context,3,0,0.0,0.0
+c012-06,c012,canola oil,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c012-07,c012,sausage,assoc_rules_context,2,0,0.0,0.0
+c012-08,c012,grapeseed oil,lm_only,3,2,2.0,1.0
+c012-09,c012,whole milk,word2vec_cuisine,2,0,0.0,0.0
+c012-10,c012,pure vanilla extract,word2vec_cuisine,3,0,0.0,0.0
+c013-01,c013,asparagus,word2vec_cuisine,3,0,0.0,0.0
+c013-02,c013,garlic,w2v_contextual;word2vec,1,0,0.0,0.0
+c013-03,c013,vegetable oil,lm_only;lm_rerank;word2vec,2,2,2.0,1.0
+c013-04,c013,tomato,w2v_contextual,2,0,0.0,0.0
+c013-05,c013,basil,assoc_rules_context,3,0,0.0,0.0
+c013-06,c013,low sodium soy sauce,word2vec_cuisine,2,0,0.0,0.0
+c013-07,c013,oregano,assoc_rules_context,1,0,0.0,0.0
+c013-08,c013,red pepper,w2v_contextual,3,0,0.0,0.0
+c013-09,c013,canola oil,lm_only;lm_rerank;word2vec;word2vec_cuisine,1,2,2.0,1.0
+c013-10,c013,parsley,assoc_rules_context,2,0,0.0,0.0
+c013-11,c013,avocado oil,lm_only;lm_rerank,3,2,2.0,1.0
+c014-01,c014,baking soda,lm_only;lm_rerank;word2vec;word2vec_cuisine,1,0,0.0,0.0
+c014-02,c014,pecan,assoc_rules_context,3,0,0.0,0.0
+c014-03,c014,margarine,assoc_rules_context,1,0,0.0,0.0
+c014-04,c014,shortening,assoc_rules_context,2,0,0.0,0.0
+c014-05,c014,active dry yeast,lm_only;w2v_contextual;word2vec_cuisine,2,1,1.0,1.0
+c014-06,c014,baking pwdr,w2v_contextual;word2vec,1,2,2.0,1.0
+c014-07,c014,all-purpose flour,lm_only,2,0,0.0,0.0
+c014-08,c014,mashed banana,word2vec,3,0,0.0,0.0
+c014-09,c014,tap water,word2vec_cuisine,3,0,0.0,0.0
+c014-10,c014,self-rising flour,lm_rerank,2,1,1.0,1.0
+c014-11,c014,buttermilk,lm_rerank,3,0,0.0,0.0
+c014-12,c014,dry yeast,w2v_contextual,2,1,1.0,1.0
+c015-01,c015,dried pinto bean,lm_rerank,2,1,1.0,1.0
+c015-02,c015,chili bean,w2v_contextual;word2vec,1,2,2.0,1.0
+c015-03,c015,cooked rice,assoc_rules_context,2,0,0.0,0.0
+c015-04,c015,white kidney bean,lm_only;lm_rerank;word2vec,1,2,2.0,1.0
+c015-05,c015,sauerkraut,lm_only,3,0,0.0,0.0
+c015-06,c015,great northern bean,w2v_contextual,3,2,2.0,1.0
+c015-07,c015,garbanzo bean,lm_rerank;word2vec_cuisine,3,1,1.0,1.0
+c015-08,c015,black-eyed pea,w2v_contextual;word2vec,2,1,1.0,1.0
+c015-09,c015,cannellini bean,lm_only,2,2,2.0,1.0
+c015-10,c015,mild chili powder,word2vec_cuisine,1,0,0.0,0.0
+c015-11,c015,hot italian sausage,word2vec_cuisine,2,0,0.0,0.0
+c015-12,c015,chili sauce,assoc_rules_context,3,0,0.0,0.0
+c015-13,c015,stewed tomato,assoc_rules_context,1,0,0.0,0.0
+c016-01,c016,lebanese cucumber,word2vec,3,0,0.0,0.0
+c016-02,c016,green capsicum,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c016-03,c016,beef mince,w2v_contextual,2,0,0.0,0.0
+c016-04,c016,lentil,word2vec_cuisine,1,0,0.0,0.0
+c016-05,c016,aubergine,lm_only;lm_rerank,2,1,1.0,1.0
+c016-06,c016,red chily,word2vec_cuisine,3,1,1.0,1.0
+c016-07,c016,spring onion,w2v_contextual;word2vec,2,1,1.0,1.0
+c016-08,c016,red chile,word2vec_cuisine,2,1,1.0,1.0
+c016-09,c016,courgette,lm_rerank,2,1,1.0,1.0
+c016-10,c016,red cayenne pepper,lm_only,3,0,0.0,0.0
+c017-01,c017,ziti pasta,lm_rerank;w2v_contextual;word2vec;word2vec_cuisine,2,2,2.0,1.0
+c017-02,c017,penne,lm_rerank;w2v_contextual;word2vec,2,2,2.0,1.0
+c017-03,c017,whole wheat pasta,lm_only,3,1,1.0,1.0
+c017-04,c017,fettuccine pasta,lm_only,1,1,1.0,1.0
+c017-05,c017,salt ground pepper,word2vec_cuisine,1,0,0.0,0.0
+c017-06,c017,penne pasta,lm_rerank;w2v_contextual;word2vec;word2vec_cuisine,1,2,2.0,1.0
+c017-07,c017,fettuccine,lm_only,2,1,1.0,1.0
+c018-01,c018,instant yeast,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c018-02,c018,rye flour,lm_rerank,2,0,0.0,0.0
+c018-03,c018,sourdough starter,lm_rerank,3,0,0.0,0.0
+c018-04,c018,whole wheat flour,lm_only;word2vec_cuisine,3,1,1.0,1.0
+c018-05,c018,fast rising yeast,word2vec;word2vec_cuisine,2,0,0.0,0.0
+c018-06,c018,dry yeast,w2v_contextual,1,0,0.0,0.0
+c018-07,c018,yeast,assoc_rules_context,1,0,0.0,0.0
+c018-08,c018,unbleached all-purpose flour,lm_only,1,2,2.0,1.0
+c018-09,c018,active dry yeast,w2v_contextual;word2vec;word2vec_cuisine,1,0,0.0,0.0
+c018-10,c018,poppy seed,assoc_rules_context,2,0,0.0,0.0
+c018-11,c018,unbleached white flour,lm_only,2,2,2.0,1.0
+c018-12,c018,evaporated milk,assoc_rules_context,3,0,0.0,0.0
+c019-01,c019,italian sausage,w2v_contextual,1,0,0.0,0.0
+c019-02,c019,pepper,word2vec,1,0,0.0,0.0
+c019-03,c019,oregano,assoc_rules_context;lm_only;lm_rerank,1,0,0.0,0.0
+c019-04,c019,garlic,lm_rerank;word2vec,2,1,1.0,1.0
+c019-05,c019,tomato,w2v_contextual;word2vec,2,0,0.0,0.0
+c019-06,c019,italian tomato,w2v_contextual,3,0,0.0,0.0
+c019-07,c019,extra virgin olive oil,lm_only,1,0,0.0,0.0
+c019-08,c019,smoked sausage,word2vec_cuisine,2,0,0.0,0.0
+c019-09,c019,sweet italian sausage link,word2vec_cuisine,1,0,0.0,0.0
+c019-10,c019,paprika,assoc_rules_context,3,0,0.0,0.0
+c019-11,c019,sweet italian sausage,word2vec_cuisine,3,0,0.0,0.0
+c019-12,c019,black pepper,assoc_rules_context,2,0,0.0,0.0
+c019-13,c019,cayenne pepper,lm_only;lm_rerank,2,0,0.0,0.0
+c020-01,c020,ground turkey,assoc_rules_context;lm_rerank;word2vec,2,1,1.0,1.0
+c020-02,c020,ground sirloin,lm_only;word2vec_cuisine,3,1,1.0,1.0
+c020-03,c020,meatball,w2v_contextual,2,0,0.0,0.0
+c020-04,c020,lean ground beef,lm_only,1,1,1.0,1.0
+c020-05,c020,sausage,assoc_rules_context,1,1,1.0,1.0
+c020-06,c020,white bread,word2vec_cuisine,2,0,0.0,0.0
+c020-07,c020,ground beef,lm_only,2,2,2.0,1.0
+c020-08,c020,ground chicken,lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c020-09,c020,beer,assoc_rules_context,3,0,0.0,0.0
+c020-10,c020,ground veal,lm_rerank;w2v_contextual;word2vec;word2vec_cuisine,1,2,2.0,1.0
+c021-01,c021,coriander seed,lm_rerank;w2v_contextual;word2vec,2,1,1.0,1.0
+c021-02,c021,fenugreek seed,lm_only;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c021-03,c021,horseradish,assoc_rules_context,2,0,0.0,0.0
+c021-04,c021,caraway seed,assoc_rules_context,3,1,1.0,1.0
+c021-05,c021,okra,word2vec_cuisine,2,0,0.0,0.0
+c021-06,c021,cumin seed,lm_rerank;w2v_contextual,2,1,1.0,1.0
+c021-07,c021,roasted peanut,word2vec_cuisine,3,0,0.0,0.0
+c021-08,c021,dill weed,assoc_rules_context,1,0,0.0,0.0
+c021-09,c021,coriander powder,lm_only,3,0,0.0,0.0
+c021-10,c021,tamarind juice,word2vec_cuisine,1,0,0.0,0.0
+c021-11,c021,black peppercorn,lm_only,2,1,1.0,1.0
+c021-12,c021,pickling salt,word2vec,1,0,0.0,0.0
+c022-01,c022,bread,word2vec_cuisine,3,0,0.0,0.0
+c022-02,c022,butter,w2v_contextual;word2vec,1,1,1.0,1.0
+c022-03,c022,mashed banana,lm_rerank;word2vec,2,0,0.0,0.0
+c022-04,c022,all-purpose flour,lm_only,2,0,0.0,0.0
+c022-05,c022,pecan,assoc_rules_context,3,0,0.0,0.0
+c022-06,c022,whole wheat flour,lm_only,3,0,0.0,0.0
+c022-07,c022,plain flour,word2vec_cuisine,1,0,0.0,0.0
+c022-08,c022,boiling water,assoc_rules_context,2,0,0.0,0.0
+c022-09,c022,margarine,assoc_rules_context;lm_rerank;w2v_contextual,1,1,1.0,1.0
+c022-10,c022,active dry yeast,word2vec_cuisine,2,0,0.0,0.0
+c022-11,c022,buttermilk,lm_only;lm_rerank,1,1,1.0,1.0
+c022-12,c022,shortening,w2v_contextual,2,1,1.0,1.0
+c023-01,c023,vegetable oil,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c023-02,c023,peanut butter,word2vec_cuisine,2,0,0.0,0.0
+c023-03,c023,oregano,assoc_rules_context,1,0,0.0,0.0
+c023-04,c023,garlic,word2vec,1,0,0.0,0.0
+c023-05,c023,basil,assoc_rules_context,3,0,0.0,0.0
+c023-06,c023,avocado oil,lm_rerank,3,2,2.0,1.0
+c023-07,c023,brown lentil,word2vec_cuisine,1,0,0.0,0.0
+c023-08,c023,fennel,w2v_contextual,2,0,0.0,0.0
+c023-09,c023,butternut squash,lm_only,3,0,0.0,0.0
+c023-10,c023,parsley,assoc_rules_context,2,0,0.0,0.0
+c023-11,c023,parsnip,word2vec_cuisine,3,0,0.0,0.0
+c023-12,c023,canola oil,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c024-01,c024,oregano,lm_only,3,0,0.0,0.0
+c024-02,c024,red pepper,lm_rerank;word2vec,1,0,0.0,0.0
+c024-03,c024,red bell pepper,lm_rerank,3,0,0.0,0.0
+c024-04,c024,olive oil,word2vec,2,0,0.0,0.0
+c024-05,c024,chili pepper,w2v_contextual,2,0,0.0,0.0
+c024-06,c024,carrot,assoc_rules_context,2,0,0.0,0.0
+c024-07,c024,lemon wedge,word2vec_cuisine,3,0,0.0,0.0
+c024-08,c024,garam masala,lm_only,2,0,0.0,0.0
+c024-09,c024,red chili pepper,w2v_contextual,1,0,0.0,0.0
+c024-10,c024,green pea,w2v_contextual,3,0,0.0,0.0
+c024-11,c024,celery,assoc_rules_context,3,0,0.0,0.0
+c024-12,c024,sauce,word2vec,3,0,0.0,0.0
+c024-13,c024,black pepper,assoc_rules_context,1,0,0.0,0.0
+c024-14,c024,whole tomato,word2vec_cuisine,2,0,0.0,0.0
+c024-15,c024,cayenne pepper,lm_only;lm_rerank,1,0,0.0,0.0
+c024-16,c024,courgette,word2vec_cuisine,1,0,0.0,0.0
+c025-01,c025,extra virgin olive oil,lm_only,3,0,0.0,0.0
+c025-02,c025,tomato,assoc_rules_context,3,0,0.0,0.0
+c025-03,c025,vegetable broth,word2vec_cuisine,3,0,0.0,0.0
+c025-04,c025,olive oil,lm_rerank;word2vec,2,0,0.0,0.0
+c025-05,c025,paprika,w2v_contextual,3,0,0.0,0.0
+c025-06,c025,red bell pepper,lm_rerank,3,0,0.0,0.0
+c025-07,c025,cayenne pepper,lm_only,1,0,0.0,0.0
+c025-08,c025,tomato paste,w2v_contextual,1,0,0.0,0.0
+c025-09,c025,carrot,assoc_rules_context,1,0,0.0,0.0
+c025-10,c025,sauce,word2vec,3,0,0.0,0.0
+c025-11,c025,celery,assoc_rules_context,2,0,0.0,0.0
+c025-12,c025,tomato puree,w2v_contextual,2,0,0.0,0.0
+c025-13,c025,red pepper,lm_rerank;word2vec,1,0,0.0,0.0
+c025-14,c025,vegetable stock,word2vec_cuisine,1,0,0.0,0.0
+c025-15,c025,dried oregano,lm_only,2,0,0.0,0.0
+c025-16,c025,collard green,word2vec_cuisine,2,0,0.0,0.0
+c026-01,c026,chicken bouillon,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c026-02,c026,chicken bouillon granule,w2v_contextual,2,2,2.0,1.0
+c026-03,c026,thyme,assoc_rules_context,3,0,0.0,0.0
+c026-04,c026,vegetable broth,lm_only,1,2,2.0,1.0
+c026-05,c026,parsley,assoc_rules_context,2,0,0.0,0.0
+c026-06,c026,mushroom,assoc_rules_context,1,0,0.0,0.0
+c026-07,c026,chicken stock,lm_only;lm_rerank;word2vec;word2vec_cuisine,1,2,2.0,1.0
+c026-08,c026,corn,word2vec_cuisine,2,0,0.0,0.0
+c026-09,c026,chicken bouillon cube,lm_rerank;w2v_contextual;word2vec,3,2,2.0,1.0
+c026-10,c026,cornbread,word2vec_cuisine,1,0,0.0,0.0
+c027-01,c027,all-purpose flour,lm_only,3,0,0.0,0.0
+c027-02,c027,pear,word2vec_cuisine,2,0,0.0,0.0
+c027-03,c027,shortening,assoc_rules_context,1,0,0.0,0.0
+c027-04,c027,margarine,assoc_rules_context,2,0,0.0,0.0
+c027-05,c027,water,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c027-06,c027,splenda granular,w2v_contextual;word2vec,3,2,2.0,1.0
+c027-07,c027,egg,w2v_contextual,2,0,0.0,0.0
+c027-08,c027,red food coloring,lm_rerank,3,0,0.0,0.0
+c027-09,c027,dark corn syrup,word2vec_cuisine,1,2,2.0,1.0
+c027-10,c027,real butter,word2vec_cuisine,3,0,0.0,0.0
+c027-11,c027,coloring,word2vec,1,0,0.0,0.0
+c027-12,c027,baking soda,assoc_rules_context,3,0,0.0,0.0
+c027-13,c027,maple syrup,lm_only,1,1,1.0,1.0
+c027-14,c027,corn syrup,lm_only;lm_rerank,2,2,2.0,1.0
+c028-01,c028,chili bean,word2vec,2,1,1.0,1.0
+c028-02,c028,black-eyed pea,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c028-03,c028,ground pork,word2vec_cuisine,1,0,0.0,0.0
+c028-04,c028,bun,word2vec_cuisine,3,0,0.0,0.0
+c028-05,c028,frozen corn,w2v_contextual,3,0,0.0,0.0
+c028-06,c028,white kidney bean,lm_only;lm_rerank,1,2,2.0,1.0
+c028-07,c028,hot dog,word2vec_cuisine,2,0,0.0,0.0
+c028-08,c028,sauerkraut,lm_only,2,0,0.0,0.0
+c028-09,c028,cannellini bean,lm_only,3,2,2.0,1.0
+c028-10,c028,stewed tomato,assoc_rules_context,1,0,0.0,0.0
+c028-11,c028,pinto bean,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c028-12,c028,cooked rice,assoc_rules_context,2,0,0.0,0.0
+c028-13,c028,chili sauce,assoc_rules_context,3,0,0.0,0.0
+c029-01,c029,sea salt,assoc_rules_context,2,0,0.0,0.0
+c029-02,c029,red wine vinegar,lm_only;lm_rerank,1,1,1.0,1.0
+c029-03,c029,mint leaf,assoc_rules_context,1,0,0.0,0.0
+c029-04,c029,caper,w2v_contextual,2,0,0.0,0.0
+c029-05,c029,apple cider vinegar,lm_only;lm_rerank,1,1,1.0,1.0
+c029-06,c029,pine nut,w2v_contextual,3,0,0.0,0.0
+c029-07,c029,anchovy,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c029-08,c029,chili flake,word2vec,1,0,0.0,0.0
+c029-09,c029,roasted garlic,word2vec_cuisine,3,0,0.0,0.0
+c029-10,c029,canola oil,lm_only;word2vec_cuisine,2,0,0.0,0.0
+c029-11,c029,dijon mustard,assoc_rules_context,3,0,0.0,0.0
+c029-12,c029,thyme sprig,word2vec_cuisine,1,0,0.0,0.0
+c030-01,c030,milk,word2vec;word2vec_cuisine,3,0,0.0,0.0
+c030-02,c030,all-purpose,assoc_rules_context;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c030-03,c030,shortening,lm_rerank,2,0,0.0,0.0
+c030-04,c030,egg yolk,word2vec_cuisine,1,0,0.0,0.0
+c030-05,c030,margarine,assoc_rules_context;word2vec_cuisine,2,0,0.0,0.0
+c030-06,c030,bisquick,word2vec,2,1,1.0,1.0
+c030-07,c030,pecan,assoc_rules_context,3,0,0.0,0.0
+c030-08,c030,cornflour,lm_only,2,0,0.0,0.0
+c030-09,c030,cornstarch,lm_only;lm_rerank,1,0,0.0,0.0
+c030-10,c030,baking soda,lm_only,3,0,0.0,0.0
+c030-11,c030,cream,w2v_contextual,3,0,0.0,0.0
+c030-12,c030,baking pwdr,w2v_contextual,2,0,0.0,0.0
+c031-01,c031,yoghurt,lm_rerank;word2vec,2,2,2.0,1.0
+c031-02,c031,white onion,assoc_rules_context,2,0,0.0,0.0
+c031-03,c031,sour cream,lm_only;word2vec_cuisine,1,1,1.0,1.0
+c031-04,c031,dried mint,w2v_contextual,2,0,0.0,0.0
+c031-05,c031,low-fat yogurt,lm_only;lm_rerank;word2vec,1,2,2.0,1.0
+c031-06,c031,extra virgin olive oil,lm_only,1,0,0.0,0.0
+c031-07,c031,bulgur wheat,w2v_contextual,3,0,0.0,0.0
+c031-08,c031,corn kernel,assoc_rules_context,1,0,0.0,0.0
+c031-09,c031,pita bread,word2vec_cuisine,2,0,0.0,0.0
+c031-10,c031,garlic powder,word2vec_cuisine,3,0,0.0,0.0
+c031-11,c031,greek yogurt,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c031-12,c031,red potato,assoc_rules_context,3,0,0.0,0.0
+c032-01,c032,seedless cucumber,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c032-02,c032,romaine lettuce,lm_rerank;word2vec_cuisine,1,0,0.0,0.0
+c032-03,c032,mesclun,word2vec,3,0,0.0,0.0
+c032-04,c032,red radish,lm_rerank,2,1,1.0,1.0
+c032-05,c032,heart palm,w2v_contextual,2,0,0.0,0.0
+c032-06,c032,red bell pepper,lm_only,2,1,1.0,1.0
+c032-07,c032,avocado,word2vec_cuisine,3,0,0.0,0.0
+c032-08,c032,arugula,lm_only,3,0,0.0,0.0
+c032-09,c032,green bell pepper,lm_only,1,1,1.0,1.0
+c032-10,c032,kirby cucumber,word2vec,2,2,2.0,1.0
+c032-11,c032,grape tomato,word2vec_cuisine,2,0,0.0,0.0
+c032-12,c032,kalamata olive,w2v_contextual,3,0,0.0,0.0
+c033-01,c033,shiitake mushroom,lm_only,2,0,0.0,0.0
+c033-02,c033,ginger,assoc_rules_context,2,0,0.0,0.0
+c033-03,c033,cooking sherry,word2vec_cuisine,1,0,0.0,0.0
+c033-04,c033,scallop,word2vec_cuisine,3,0,0.0,0.0
+c033-05,c033,lean beef,word2vec_cuisine,2,0,0.0,0.0
+c033-06,c033,tamari,lm_only,3,2,2.0,1.0
+c033-07,c033,hoisin sauce,lm_rerank;w2v_contextual;word2vec,2,1,1.0,1.0
+c033-08,c033,red wine vinegar,lm_only,1,0,0.0,0.0
+c033-09,c033,broccoli floret,assoc_rules_context,3,0,0.0,0.0
+c033-10,c033,red pepper flake,assoc_rules_context,1,0,0.0,0.0
+c033-11,c033,teriyaki sauce,lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c033-12,c033,soya sauce,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c034-01,c034,medium-dry sherry,w2v_contextual;word2vec,2,2,2.0,1.0
+c034-02,c034,bean sprout,assoc_rules_context,1,0,0.0,0.0
+c034-03,c034,dry white wine,lm_rerank,2,1,1.0,1.0
+c034-04,c034,steamed rice,word2vec_cuisine,3,0,0.0,0.0
+c034-05,c034,white wine vinegar,lm_only,2,0,0.0,0.0
+c034-06,c034,white wine,lm_only,1,1,1.0,1.0
+c034-07,c034,rice wine,w2v_contextual,3,2,2.0,1.0
+c034-08,c034,sweet sherry,lm_only;lm_rerank,3,1,1.0,1.0
+c034-09,c034,gingerroot,assoc_rules_context,2,0,0.0,0.0
+c034-10,c034,cooking sherry,word2vec,3,1,1.0,1.0
+c034-11,c034,hoisin sauce,assoc_rules_context;word2vec_cuisine,2,0,0.0,0.0
+c034-12,c034,sherry wine,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c034-13,c034,beef flank steak,word2vec_cuisine,1,0,0.0,0.0
+c035-01,c035,red pepper,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c035-02,c035,red bell pepper,lm_rerank,3,0,0.0,0.0
+c035-03,c035,dried oregano,lm_only,2,0,0.0,0.0
+c035-04,c035,boneless skinless chicken breast,lm_only,3,0,0.0,0.0
+c035-05,c035,sauce,word2vec,3,0,0.0,0.0
+c035-06,c035,celery,assoc_rules_context,3,0,0.0,0.0
+c035-07,c035,oriental sesame oil,word2vec_cuisine,2,0,0.0,0.0
+c035-08,c035,olive oil,word2vec,2,0,0.0,0.0
+c035-09,c035,black pepper,assoc_rules_context,1,0,0.0,0.0
+c035-10,c035,coarse salt,word2vec_cuisine,1,0,0.0,0.0
+c035-11,c035,cayenne pepper,lm_only;lm_rerank,1,0,0.0,0.0
+c035-12,c035,red chili pepper,w2v_contextual,1,0,0.0,0.0
+c035-13,c035,beef steak,word2vec_cuisine,3,0,0.0,0.0
+c035-14,c035,carrot,assoc_rules_context,2,0,0.0,0.0
+c035-15,c035,hot chili sauce,w2v_contextual,2,0,0.0,0.0
+c036-01,c036,lean pork,word2vec_cuisine,2,1,1.0,1.0
+c036-02,c036,egg white,word2vec_cuisine,1,0,0.0,0.0
+c036-03,c036,lump crabmeat,lm_rerank,2,1,1.0,1.0
+c036-04,c036,white fish,w2v_contextual,3,1,1.0,1.0
+c036-05,c036,black pepper,assoc_rules_context,2,0,0.0,0.0
+c036-06,c036,chicken,assoc_rules_context,3,1,1.0,1.0
+c036-07,c036,red snapper,lm_only;lm_rerank,3,1,1.0,1.0
+c036-08,c036,prawn,w2v_contextual;word2vec,2,2,2.0,1.0
+c036-09,c036,crabmeat,lm_only;lm_rerank,1,1,1.0,1.0
+c036-10,c036,cayenne pepper,lm_only,2,0,0.0,0.0
+c036-11,c036,wonton skin,word2vec_cuisine,3,0,0.0,0.0
+c036-12,c036,red pepper,assoc_rules_context,1,0,0.0,0.0
+c036-13,c036,scallop,w2v_contextual;word2vec,1,2,2.0,1.0
+c036-14,c036,crab,word2vec,1,1,1.0,1.0
+c037-01,c037,green bell pepper,lm_only,2,0,0.0,0.0
+c037-02,c037,macaroni,lm_rerank;word2vec,1,0,0.0,0.0
+c037-03,c037,rice,w2v_contextual,2,0,0.0,0.0
+c037-04,c037,turnip,lm_only;lm_rerank;w2v_contextual,1,1,1.0,1.0
+c037-05,c037,hash brown,word2vec,3,2,2.0,1.0
+c037-06,c037,marjoram,word2vec_cuisine,3,0,0.0,0.0
+c037-07,c037,pea,w2v_contextual,3,0,0.0,0.0
+c037-08,c037,dried mint,word2vec_cuisine,2,0,0.0,0.0
+c037-09,c037,tater,word2vec,1,1,1.0,1.0
+c037-10,c037,minute rice,word2vec_cuisine,1,0,0.0,0.0
+c037-11,c037,chicken broth,assoc_rules_context,1,0,0.0,0.0
+c037-12,c037,elbow macaroni,lm_only;lm_rerank,1,0,0.0,0.0
+c037-13,c037,pepper,assoc_rules_context,2,0,0.0,0.0
+c037-14,c037,celery,assoc_rules_context,3,0,0.0,0.0
+c038-01,c038,herb,w2v_contextual;word2vec,2,1,1.0,1.0
+c038-02,c038,eggplant,word2vec_cuisine,2,0,0.0,0.0
+c038-03,c038,shrimp,word2vec_cuisine,1,0,0.0,0.0
+c038-04,c038,paprika,w2v_contextual,3,0,0.0,0.0
+c038-05,c038,tabasco sauce,w2v_contextual,1,0,0.0,0.0
+c038-06,c038,button mushroom,word2vec_cuisine,3,0,0.0,0.0
+c038-07,c038,thyme,assoc_rules_context;lm_rerank,2,0,0.0,0.0
+c038-08,c038,dried oregano,lm_only,2,0,0.0,0.0
+c038-09,c038,flat-leaf,word2vec,2,2,2.0,1.0
+c038-10,c038,oregano,lm_only,3,0,0.0,0.0
+c038-11,c038,cayenne pepper,lm_only,1,0,0.0,0.0
+c038-12,c038,white wine,assoc_rules_context,3,0,0.0,0.0
+c038-13,c038,marjoram,lm_rerank;word2vec,1,0,0.0,0.0
+c038-14,c038,tarragon,lm_rerank,3,1,1.0,1.0
+c038-15,c038,chicken broth,assoc_rules_context,1,0,0.0,0.0
+c039-01,c039,red bell pepper,lm_only,1,1,1.0,1.0
+c039-02,c039,red pepper,lm_rerank,3,0,0.0,0.0
+c039-03,c039,chicken broth,assoc_rules_context,1,0,0.0,0.0
+c039-04,c039,parmesan cheese,lm_rerank;word2vec,1,0,0.0,0.0
+c039-05,c039,tabasco sauce,w2v_contextual,1,0,0.0,0.0
+c039-06,c039,fettuccine,word2vec_cuisine,2,0,0.0,0.0
+c039-07,c039,pepper,w2v_contextual,2,0,0.0,0.0
+c039-08,c039,potato,assoc_rules_context,3,0,0.0,0.0
+c039-09,c039,parsley,assoc_rules_context,2,0,0.0,0.0
+c039-10,c039,boneless skinless chicken breast,lm_only,3,0,0.0,0.0
+c039-11,c039,frozen vegetable,word2vec,2,0,0.0,0.0
+c039-12,c039,angel hair pasta,word2vec_cuisine,3,0,0.0,0.0
+c039-13,c039,green onion,word2vec_cuisine,1,0,0.0,0.0
+c039-14,c039,green bell pepper,lm_only,2,1,1.0,1.0
+c039-15,c039,mozzarella cheese,lm_rerank,2,0,0.0,0.0
+c039-16,c039,cooking sherry,w2v_contextual;word2vec,1,0,0.0,0.0
+c040-01,c040,raw shrimp,word2vec_cuisine,1,0,0.0,0.0
+c040-02,c040,marinade,w2v_contextual,3,0,0.0,0.0
+c040-03,c040,tomato,assoc_rules_context,3,0,0.0,0.0
+c040-04,c040,boneless chicken,word2vec_cuisine,2,0,0.0,0.0
+c040-05,c040,oregano,lm_only;lm_rerank,2,0,0.0,0.0
+c040-06,c040,dried oregano,lm_only,1,0,0.0,0.0
+c040-07,c040,chili pepper,w2v_contextual,1,0,0.0,0.0
+c040-08,c040,red pepper,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c040-09,c040,carrot,assoc_rules_context,1,0,0.0,0.0
+c040-10,c040,sauce,word2vec,3,0,0.0,0.0
+c040-11,c040,whole chicken,word2vec_cuisine,3,0,0.0,0.0
+c040-12,c040,olive oil,lm_rerank;word2vec,1,0,0.0,0.0
+c040-13,c040,cayenne,lm_only,3,0,0.0,0.0
+c040-14,c040,celery,assoc_rules_context,2,0,0.0,0.0
+c041-01,c041,kirsch,w2v_contextual;word2vec,3,1,1.0,1.0
+c041-02,c041,sweet vermouth,lm_only;lm_rerank,2,1,1.0,1.0
+c041-03,c041,rum,assoc_rules_context,1,2,2.0,1.0
+c041-04,c041,sweetened condensed milk,lm_only,3,0,0.0,0.0
+c041-05,c041,port wine,lm_rerank;w2v_contextual;word2vec,2,1,1.0,1.0
+c041-06,c041,almond,word2vec_cuisine,3,0,0.0,0.0
+c041-07,c041,sultana,word2vec_cuisine,1,0,0.0,0.0
+c041-08,c041,flaked coconut,assoc_rules_context,2,0,0.0,0.0
+c041-09,c041,ground clove,word2vec_cuisine,2,0,0.0,0.0
+c041-10,c041,cognac,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c041-11,c041,whipping cream,assoc_rules_context,3,0,0.0,0.0
+c041-12,c041,marmalade,lm_only,1,0,0.0,0.0
+c042-01,c042,red bean,word2vec,3,1,1.0,1.0
+c042-02,c042,pepper,w2v_contextual,3,0,0.0,0.0
+c042-03,c042,mexicorn,word2vec,2,2,2.0,1.0
+c042-04,c042,squash,w2v_contextual,2,1,1.0,1.0
+c042-05,c042,hard-boiled egg,lm_only,1,0,0.0,0.0
+c042-06,c042,vegetable broth,lm_only,3,0,0.0,0.0
+c042-07,c042,lean ground beef,lm_only,2,0,0.0,0.0
+c042-08,c042,cream-style,w2v_contextual;word2vec,1,1,1.0,1.0
+c042-09,c042,curry powder,assoc_rules_context,2,0,0.0,0.0
+c042-10,c042,green bean,assoc_rules_context,1,2,2.0,1.0
+c042-11,c042,hominy,lm_rerank,3,1,1.0,1.0
+c042-12,c042,pinto bean,lm_rerank,2,1,1.0,1.0
+c042-13,c042,bell pepper,assoc_rules_context,3,1,1.0,1.0
+c042-14,c042,black-eyed pea,lm_rerank,1,1,1.0,1.0
+c043-01,c043,demerara sugar,w2v_contextual,1,2,2.0,1.0
+c043-02,c043,rolled oat,word2vec_cuisine,3,0,0.0,0.0
+c043-03,c043,molasses,lm_rerank;word2vec,1,1,1.0,1.0
+c043-04,c043,blackstrap molasses,lm_rerank,3,0,0.0,0.0
+c043-05,c043,chocolate chip,word2vec_cuisine,2,1,1.0,1.0
+c043-06,c043,walnut,assoc_rules_context,3,0,0.0,0.0
+c043-07,c043,maple syrup,lm_only;lm_rerank;w2v_contextual,2,2,2.0,1.0
+c043-08,c043,raisin,assoc_rules_context,2,1,1.0,1.0
+c043-09,c043,corn syrup,w2v_contextual;word2vec,2,1,1.0,1.0
+c043-10,c043,granulated sugar,lm_only,1,2,2.0,1.0
+c043-11,c043,light-brown sugar,word2vec,2,2,2.0,1.0
+c043-12,c043,white chocolate chip,word2vec_cuisine,1,1,1.0,1.0
+c043-13,c043,white sugar,assoc_rules_context;lm_only,1,2,2.0,1.0
+c044-01,c044,hazelnut,lm_only;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c044-02,c044,sunflower seed,lm_only,2,1,1.0,1.0
+c044-03,c044,pistachio,lm_only;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c044-04,c044,cashew,lm_rerank;w2v_contextual;word2vec,2,2,2.0,1.0
+c044-05,c044,dark brown sugar,word2vec_cuisine,2,0,0.0,0.0
+c044-06,c044,soft brown sugar,word2vec_cuisine,3,0,0.0,0.0
+c044-07,c044,evaporated milk,assoc_rules_context,1,0,0.0,0.0
+c044-08,c044,cooking apple,word2vec_cuisine,1,0,0.0,0.0
+c044-09,c044,cream,assoc_rules_context,2,1,1.0,1.0
+c044-10,c044,boiling water,assoc_rules_context,3,0,0.0,0.0
+c045-01,c045,low sodium soy sauce,word2vec_cuisine,2,0,0.0,0.0
+c045-02,c045,hot chili sauce,w2v_contextual,2,1,1.0,1.0
+c045-03,c045,boneless skinless chicken breast,assoc_rules_context;lm_only,1,0,0.0,0.0
+c045-04,c045,linguine,word2vec_cuisine,1,0,0.0,0.0
+c045-05,c045,red chili flake,w2v_contextual;word2vec,3,2,2.0,1.0
+c045-06,c045,hot pepper flake,word2vec,1,2,2.0,1.0
+c045-07,c045,roma tomato,assoc_rules_context,2,0,0.0,0.0
+c045-08,c045,dried oregano,lm_only,3,0,0.0,0.0
+c045-09,c045,plum tomato,assoc_rules_context,3,0,0.0,0.0
+c045-10,c045,boneless skinless chicken breast half,word2vec_cuisine,3,0,0.0,0.0
+c045-11,c045,dried red pepper,lm_rerank,2,2,2.0,1.0
+c045-12,c045,cayenne pepper,lm_only;lm_rerank,1,2,2.0,1.0
+c045-13,c045,dry red pepper,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c046-01,c046,purple onion,word2vec,2,1,1.0,1.0
+c046-02,c046,yellow onion,lm_only,3,1,1.0,1.0
+c046-03,c046,chicken breast,assoc_rules_context,3,0,0.0,0.0
+c046-04,c046,extra virgin olive oil,lm_only,2,0,0.0,0.0
+c046-05,c046,red cabbage,word2vec_cuisine,2,0,0.0,0.0
+c046-06,c046,red onion,assoc_rules_context;lm_only;lm_rerank;word2vec,1,1,1.0,1.0
+c046-07,c046,scallion,assoc_rules_context;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c046-08,c046,spring onion,lm_rerank;w2v_contextual,2,2,2.0,1.0
+c046-09,c046,sesame oil,word2vec_cuisine,3,0,0.0,0.0
+c046-10,c046,napa cabbage,w2v_contextual;word2vec_cuisine,1,0,0.0,0.0
+c047-01,c047,palm sugar,w2v_contextual;word2vec,2,0,0.0,0.0
+c047-02,c047,beef,assoc_rules_context,3,0,0.0,0.0
+c047-03,c047,tamarind juice,lm_rerank,2,0,0.0,0.0
+c047-04,c047,pumpkin,word2vec_cuisine,3,0,0.0,0.0
+c047-05,c047,turmeric,assoc_rules_context,2,0,0.0,0.0
+c047-06,c047,sweet basil,word2vec_cuisine,2,0,0.0,0.0
+c047-07,c047,eggplant,word2vec_cuisine,1,0,0.0,0.0
+c047-08,c047,garam masala,assoc_rules_context,1,0,0.0,0.0
+c047-09,c047,lemongrass,lm_rerank,3,0,0.0,0.0
+c047-10,c047,lime leaf,w2v_contextual;word2vec,3,0,0.0,0.0
+c047-11,c047,unsweetened dried coconut,lm_only,3,1,1.0,1.0
+c047-12,c047,coconut cream,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c047-13,c047,tamarind paste,lm_only,1,0,0.0,0.0
+c048-01,c048,unsweetened coconut milk,word2vec_cuisine,3,0,0.0,0.0
+c048-02,c048,chicken stock,assoc_rules_context,1,0,0.0,0.0
+c048-03,c048,white pepper,assoc_rules_context,2,0,0.0,0.0
+c048-04,c048,onion,word2vec_cuisine,2,0,0.0,0.0
+c048-05,c048,basmati rice,lm_only,2,0,0.0,0.0
+c048-06,c048,pepper,assoc_rules_context,3,0,0.0,0.0
+c048-07,c048,butternut,lm_only,3,2,2.0,1.0
+c048-08,c048,butternut squash,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c048-09,c048,acorn squash,lm_rerank;w2v_contextual;word2vec,3,1,1.0,1.0
+c048-10,c048,butter,word2vec_cuisine,1,0,0.0,0.0
+c048-11,c048,yam,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c049-01,c049,low-fat milk,assoc_rules_context,2,0,0.0,0.0
+c049-02,c049,crouton,lm_rerank,3,0,0.0,0.0
+c049-03,c049,baguette,lm_rerank;word2vec,1,2,2.0,1.0
+c049-04,c049,cottage cheese,assoc_rules_context,3,0,0.0,0.0
+c049-05,c049,maple syrup,word2vec_cuisine,1,0,0.0,0.0
+c049-06,c049,frozen puff pastry,word2vec_cuisine,2,0,0.0,0.0
+c049-07,c049,breadcrumb,assoc_rules_context,1,0,0.0,0.0
+c049-08,c049,english muffin,w2v_contextual,2,1,1.0,1.0
+c049-09,c049,unbleached all-purpose flour,lm_only,1,0,0.0,0.0
+c049-10,c049,gruyere cheese,lm_only,3,0,0.0,0.0
+c049-11,c049,roll,word2vec,1,1,1.0,1.0
+c049-12,c049,all-purpose flour,lm_only,2,0,0.0,0.0
+c049-13,c049,pastry,w2v_contextual,1,0,0.0,0.0
+c049-14,c049,muffin,lm_rerank;word2vec,2,0,0.0,0.0
+c049-15,c049,dark chocolate,word2vec_cuisine,3,0,0.0,0.0
+c049-16,c049,phyllo,w2v_contextual,3,0,0.0,0.0
+c050-01,c050,hot water,assoc_rules_context,1,0,0.0,0.0
+c050-02,c050,low-fat milk,lm_only;lm_rerank,1,1,1.0,1.0
+c050-03,c050,margarine,word2vec_cuisine,3,0,0.0,0.0
+c050-04,c050,nutmeg,word2vec_cuisine,2,0,0.0,0.0
+c050-05,c050,evaporated milk,lm_rerank;word2vec,2,2,2.0,1.0
+c050-06,c050,light cream,w2v_contextual,2,2,2.0,1.0
+c050-07,c050,buttermilk,lm_only,3,1,1.0,1.0
+c050-08,c050,heavy cream,lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c050-09,c050,heavy whipping cream,word2vec,3,2,2.0,1.0
+c050-10,c050,cream,assoc_rules_context,3,2,2.0,1.0
+c050-11,c050,half half,w2v_contextual,3,2,2.0,1.0
+c050-12,c050,pecan half,assoc_rules_context,2,0,0.0,0.0
+c050-13,c050,sour cream,word2vec_cuisine,1,1,1.0,1.0
+c051-01,c051,ground black pepper,w2v_contextual,1,0,0.0,0.0
+c051-02,c051,tomato,word2vec,3,0,0.0,0.0
+c051-03,c051,dried oregano,lm_only,3,0,0.0,0.0
+c051-04,c051,black pepper,assoc_rules_context;w2v_contextual,1,0,0.0,0.0
+c051-05,c051,celery,assoc_rules_context,3,0,0.0,0.0
+c051-06,c051,thyme,word2vec_cuisine,2,0,0.0,0.0
+c051-07,c051,rosemary,word2vec_cuisine,1,0,0.0,0.0
+c051-08,c051,red bell pepper,lm_rerank,2,0,0.0,0.0
+c051-09,c051,carrot,assoc_rules_context,2,0,0.0,0.0
+c051-10,c051,cayenne pepper,lm_only,1,0,0.0,0.0
+c051-11,c051,oregano,lm_only;lm_rerank,2,0,0.0,0.0
+c051-12,c051,thyme leave,word2vec_cuisine,3,0,0.0,0.0
+c051-13,c051,sauce,word2vec,2,0,0.0,0.0
+c051-14,c051,red pepper,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c052-01,c052,graham cracker crumb,lm_only,3,0,0.0,0.0
+c052-02,c052,margarine,word2vec_cuisine,1,0,0.0,0.0
+c052-03,c052,milk,word2vec,3,1,1.0,1.0
+c052-04,c052,ham,assoc_rules_context,3,0,0.0,0.0
+c052-05,c052,buttermilk,lm_only;lm_rerank,1,1,1.0,1.0
+c052-06,c052,monterey jack cheese,w2v_contextual,1,0,0.0,0.0
+c052-07,c052,semi-sweet chocolate chip,word2vec_cuisine,3,0,0.0,0.0
+c052-08,c052,whipping cream,word2vec_cuisine,2,1,1.0,1.0
+c052-09,c052,sharp cheddar cheese,w2v_contextual,3,0,0.0,0.0
+c052-10,c052,cheddar cheese,assoc_rules_context;lm_rerank,1,0,0.0,0.0
+c052-11,c052,cream cheese,lm_only;lm_rerank;word2vec,1,1,1.0,1.0
+c052-12,c052,swiss cheese,assoc_rules_context,2,0,0.0,0.0
+c052-13,c052,chip,w2v_contextual;word2vec,2,0,0.0,0.0
+c053-01,c053,marsala wine,w2v_contextual,2,1,1.0,1.0
+c053-02,c053,red wine,lm_only;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c053-03,c053,chicken broth,assoc_rules_context,3,1,1.0,1.0
+c053-04,c053,dry red wine,lm_only;lm_rerank,2,1,1.0,1.0
+c053-05,c053,sherry,lm_rerank;word2vec,1,1,1.0,1.0
+c053-06,c053,parsley,assoc_rules_context,2,0,0.0,0.0
+c053-07,c053,dry sherry,lm_only,3,2,2.0,1.0
+c053-08,c053,vermouth,word2vec,3,2,2.0,1.0
+c053-09,c053,pork,word2vec_cuisine,1,0,0.0,0.0
+c053-10,c053,broth,word2vec_cuisine,2,1,1.0,1.0
+c053-11,c053,lobster,word2vec_cuisine,3,0,0.0,0.0
+c053-12,c053,thyme,assoc_rules_context;w2v_contextual,1,0,0.0,0.0
+c054-01,c054,asiago cheese,lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c054-02,c054,prosciutto,w2v_contextual;word2vec,2,0,0.0,0.0
+c054-03,c054,gouda cheese,lm_only;lm_rerank,2,2,2.0,1.0
+c054-04,c054,smoked mozzarella cheese,word2vec,3,1,1.0,1.0
+c054-05,c054,gorgonzola,lm_only;w2v_contextual,3,1,1.0,1.0
+c054-06,c054,pecorino romano cheese,lm_only;lm_rerank,1,0,0.0,0.0
+c055-01,c055,elbow macaroni,lm_only;lm_rerank,1,0,0.0,0.0
+c055-02,c055,peppercorn,word2vec_cuisine,3,0,0.0,0.0
+c055-03,c055,chicken broth,assoc_rules_context,2,0,0.0,0.0
+c055-04,c055,boneless skinless chicken breast,lm_only,1,0,0.0,0.0
+c055-05,c055,parsley,w2v_contextual,3,0,0.0,0.0
+c055-06,c055,ground beef,word2vec_cuisine,1,0,0.0,0.0
+c055-07,c055,bacon,word2vec_cuisine,2,0,0.0,0.0
+c055-08,c055,pepper,assoc_rules_context,3,0,0.0,0.0
+c055-09,c055,red bell pepper,lm_only,3,0,0.0,0.0
+c055-10,c055,turnip,lm_rerank;w2v_contextual,1,1,1.0,1.0
+c055-11,c055,hash brown,word2vec,3,2,2.0,1.0
+c055-12,c055,macaroni,lm_rerank;word2vec,2,0,0.0,0.0
+c055-13,c055,bread,w2v_contextual,2,0,0.0,0.0
+c055-14,c055,tater,word2vec,1,1,1.0,1.0
+c055-15,c055,mushroom,assoc_rules_context,1,0,0.0,0.0
+c056-01,c056,nutmeg,word2vec_cuisine,1,0,0.0,0.0
+c056-02,c056,margarine,assoc_rules_context,1,0,0.0,0.0
+c056-03,c056,flour,lm_rerank;w2v_contextual;word2vec,3,1,1.0,1.0
+c056-04,c056,milk,lm_rerank;w2v_contextual;word2vec,1,0,0.0,0.0
+c056-05,c056,vanilla,word2vec_cuisine,3,0,0.0,0.0
+c056-06,c056,heavy cream,word2vec_cuisine,2,1,1.0,1.0
+c056-07,c056,boiling water,assoc_rules_context,2,0,0.0,0.0
+c056-08,c056,parmigiano-reggiano cheese,lm_only,3,0,0.0,0.0
+c056-09,c056,buttermilk,lm_only;lm_rerank,1,0,0.0,0.0
+c056-10,c056,all-purpose flour,lm_only,2,1,1.0,1.0
+c056-11,c056,pecan,assoc_rules_context,3,0,0.0,0.0
+c056-12,c056,butter,w2v_contextual;word2vec,1,0,0.0,0.0
+c057-01,c057,sake,assoc_rules_context;lm_rerank;w2v_contextual;word2vec,1,1,1.0,1.0
+c057-02,c057,rice vinegar,lm_only;lm_rerank,1,1,1.0,1.0
+c057-03,c057,sesame oil,assoc_rules_context;word2vec,3,0,0.0,0.0
+c057-04,c057,bean sprout,assoc_rules_context,2,0,0.0,0.0
+c057-05,c057,udon noodle,w2v_contextual;word2vec,2,0,0.0,0.0
+c057-06,c057,light soy sauce,lm_only,3,0,0.0,0.0
+c057-07,c057,dark soy sauce,word2vec_cuisine,3,0,0.0,0.0
+c057-08,c057,rice wine,lm_only;lm_rerank;w2v_contextual,1,1,1.0,1.0
+c057-09,c057,spinach,word2vec_cuisine,1,0,0.0,0.0
+c057-10,c057,broccoli,word2vec_cuisine,2,0,0.0,0.0
+c058-01,c058,orange juice,word2vec_cuisine,3,0,0.0,0.0
+c058-02,c058,grapeseed oil,lm_only,2,2,2.0,1.0
+c058-03,c058,unsalted butter,lm_only,3,0,0.0,0.0
+c058-04,c058,corn oil,lm_rerank;w2v_contextual;word2vec,3,2,2.0,1.0
+c058-05,c058,green bell pepper,word2vec_cuisine,1,0,0.0,0.0
+c058-06,c058,water,assoc_rules_context,3,0,0.0,0.0
+c058-07,c058,canola oil,assoc_rules_context;lm_only;lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c058-08,c058,cooking oil,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c058-09,c058,cabbage leaf,word2vec_cuisine,2,0,0.0,0.0
+c058-10,c058,sausage,assoc_rules_context,2,0,0.0,0.0
+c059-01,c059,white rice,word2vec_cuisine,3,0,0.0,0.0
+c059-02,c059,wasabi powder,w2v_contextual,2,0,0.0,0.0
+c059-03,c059,horseradish,lm_only,2,0,0.0,0.0
+c059-04,c059,imitation crabmeat,word2vec,3,1,1.0,1.0
+c059-05,c059,white fish,lm_only,3,1,1.0,1.0
+c059-06,c059,salmon fillet,lm_only;lm_rerank,1,1,1.0,1.0
+c059-07,c059,dill sprig,word2vec,1,0,0.0,0.0
+c059-08,c059,wasabi paste,w2v_contextual,1,0,0.0,0.0
+c059-09,c059,albacore tuna,lm_rerank,3,1,1.0,1.0
+c059-10,c059,seasoned rice vinegar,word2vec_cuisine,2,0,0.0,0.0
+c059-11,c059,skinless salmon fillet,lm_rerank;w2v_contextual;word2vec,2,1,1.0,1.0
+c059-12,c059,rice vinegar,word2vec_cuisine,1,0,0.0,0.0
+c060-01,c060,green pepper,word2vec_cuisine,3,0,0.0,0.0
+c060-02,c060,peanut oil,word2vec_cuisine,2,0,0.0,0.0
+c060-03,c060,quick-cooking tapioca,lm_rerank;word2vec,2,0,0.0,0.0
+c060-04,c060,oyster sauce,word2vec_cuisine,1,0,0.0,0.0
+c060-05,c060,potato starch,lm_only;w2v_contextual,3,2,2.0,1.0
+c060-06,c060,ginger,assoc_rules_context,3,0,0.0,0.0
+c060-07,c060,tapioca,word2vec,3,1,1.0,1.0
+c060-08,c060,cornflour,lm_only;lm_rerank;w2v_contextual,1,2,2.0,1.0
+c060-09,c060,white vinegar,assoc_rules_context,1,0,0.0,0.0
+c060-10,c060,corn starch,lm_rerank;w2v_contextual;word2vec,1,2,2.0,1.0
+c060-11,c060,corn syrup,lm_only,2,0,0.0,0.0
+c060-12,c060,light corn syrup,assoc_rules_context,2,0,0.0,0.0

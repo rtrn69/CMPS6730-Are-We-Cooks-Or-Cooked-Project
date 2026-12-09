@@ -1,0 +1,12 @@
+,annotated,pairs hit@10,pairs MRR@50,annotation P@1,annotation P@3,annotation P@3 95% CI,annotation rating@3,cross-cuisine overlap
+lm_rerank,yes,,,0.767,0.683,0.59 to 0.77,1.033,0.77
+word2vec,yes,0.417,0.274,0.733,0.656,0.57 to 0.74,1.039,0.907
+lm_only,yes,,,0.65,0.578,0.49 to 0.67,0.856,0.314
+w2v_contextual,yes,,,0.65,0.556,0.45 to 0.66,0.889,0.387
+assoc_rules_context,yes,0.5,0.3,0.283,0.161,0.11 to 0.22,0.233,0.889
+word2vec_cuisine,yes,,,0.133,0.122,0.07 to 0.18,0.161,0.007
+assoc_rules_context_cuisine,,,,,,,,0.051
+assoc_rules_direct,,0.083,0.014,,,,,0.944
+cooccurrence_context,,0.167,0.049,,,,,0.812
+cooccurrence_direct,,0.0,0.0,,,,,1.0
+popularity,,0.167,0.049,,,,,0.538

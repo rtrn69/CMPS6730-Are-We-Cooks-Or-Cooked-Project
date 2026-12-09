@@ -1,0 +1,20 @@
+cuisine,recipes,train,val,test,per-cuisine models,test cases
+mexican,13098,9126,1984,1988,yes,5
+italian,7121,4968,1095,1058,yes,5
+indian,5946,4198,849,899,yes,5
+southern_us,5171,3651,750,770,yes,5
+greek,3869,2719,564,586,yes,4
+chinese,3811,2693,569,549,yes,5
+cajun_creole,3117,2202,444,471,yes,4
+british,2694,1892,408,394,yes,5
+thai,2205,1539,353,313,yes,5
+french,1996,1376,273,347,yes,5
+spanish,1828,1255,292,281,yes,7
+japanese,1585,1085,255,245,yes,5
+moroccan,1421,1011,187,223,yes,0
+russian,762,529,121,112,yes,0
+vietnamese,565,397,90,78,yes,0
+irish,538,373,79,86,yes,0
+korean,433,294,69,70,no,0
+filipino,387,261,55,71,no,0
+brazilian,386,279,51,56,no,0

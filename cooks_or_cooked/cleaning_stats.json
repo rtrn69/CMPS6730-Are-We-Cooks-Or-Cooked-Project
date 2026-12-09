@@ -1,0 +1,16 @@
+{
+ "raw rows": 1178801,
+ "raw rows by source": {
+  "eightportions_allrecipes": 39522,
+  "eightportions_epicurious": 25323,
+  "eightportions_foodnetwork": 59802,
+  "foodcom_irkaal": 522517,
+  "foodcom_shuyangli94": 231637,
+  "recipenlg": 300000
+ },
+ "after removing Food.com id duplicates": 947478,
+ "after removing title + ingredient duplicates": 933003,
+ "after removing rare ingredients and recipes with < 2 ingredients": 919412,
+ "distinct ingredients before the rare-ingredient filter": 136408,
+ "distinct ingredients kept": 19187
+}

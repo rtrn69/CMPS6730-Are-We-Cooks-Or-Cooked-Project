@@ -1,0 +1,12 @@
+,cross-cuisine top-5 overlap
+word2vec_cuisine,0.007
+assoc_rules_context_cuisine,0.051
+lm_only,0.314
+w2v_contextual,0.387
+popularity,0.538
+lm_rerank,0.77
+cooccurrence_context,0.812
+assoc_rules_context,0.889
+word2vec,0.907
+assoc_rules_direct,0.944
+cooccurrence_direct,1.0

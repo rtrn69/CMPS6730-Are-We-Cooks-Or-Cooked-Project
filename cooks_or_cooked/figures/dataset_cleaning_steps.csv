@@ -1,0 +1,7 @@
+,count
+raw rows,1178801
+after removing Food.com id duplicates,947478
+after removing title + ingredient duplicates,933003
+after removing rare ingredients and recipes with < 2 ingredients,919412
+distinct ingredients before the rare-ingredient filter,136408
+distinct ingredients kept,19187

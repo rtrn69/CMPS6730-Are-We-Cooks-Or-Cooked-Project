@@ -1,0 +1,61 @@
+case_id,kind,cuisine,ingredient,title,source_id,recipe
+c001,contrast,indian,butter,Simple Vegetable Stuffed Toast Sandwiches(My old favourite!),foodcom:34308,black pepper; butter; carrot; garam masala; margarine; onion; potato; red chili powder; salt
+c002,contrast,british,butter,Uncle Bill's Whipped Shortbread Cookies,foodcom:46877,all-purpose flour; butter; green maraschino cherry; icing sugar; powdered sugar; red maraschino cherry; vanilla extract
+c003,contrast,spanish,butter,Pears with Chocolate Sauce and Cracked Black Pepper,foodcom:51856,apple brandy; baking chocolate; butter; cognac; ground black pepper; heavy cream; pear; sugar; water
+c004,contrast,japanese,butter,Maggie's Doria,foodcom:513080,butter; cheese; chicken thigh; flour; ground chicken; milk; onion; short-grain rice
+c005,contrast,spanish,sour cream,Oven-Baked Spanish Tortilla - Tapas,foodcom:469319,chive; egg; garlic; green bell pepper; olive oil; potato; red bell pepper; scallion; sour cream
+c006,contrast,mexican,sour cream,Tamale Bites,foodcom:439669,baking powder; beef; chipotle pepper; flour; garlic; ground cumin; lime juice; onion; queso fresco; salt; sour cream; thyme leave; tomato paste; vegetable shortening; water
+c007,contrast,italian,sour cream,moms quick n  easy lasagna,foodcom:182068,ground beef; lasagna noodle; low fat cottage cheese; mozzarella cheese; parmesan cheese; sour cream; spaghetti sauce
+c008,contrast,thai,sour cream,Wild Sweet &amp; Spicy Thai Baked Salmon,foodcom:474070,cashew; garlic; green bean; honey; lemon juice; lime; mint; olive oil; orange bell pepper; plain yogurt; salmon fillet; shallot; shiitake mushroom; sour cream; thai red curry paste
+c009,contrast,french,vegetable oil,vegetable salad provencal,foodcom:481981,bay leaf; dried basil; dry white wine; garlic; green pepper; ground coriander; lemon juice; onion; parsley; pepper; salt; summer squash; tomato; vegetable oil
+c010,contrast,southern_us,vegetable oil,honey and herb grilled pork,foodcom:31106,beer; boneless pork loin roast; dijon mustard; dried rosemary; garlic powder; honey; onion powder; pepper; salt; vegetable oil
+c011,contrast,chinese,vegetable oil,sesame balls  zeen doy,foodcom:212096,bean paste; boiling water; brown sugar; glutinous-rice flour; sesame seed; vegetable oil
+c012,contrast,spanish,vegetable oil,picadillo with pizzazz,foodcom:481958,chili powder; garlic powder; green olive; ground beef; hot pepper sauce; onion; pepper; raisin; salt; tomato; vegetable oil
+c013,random,mexican,olive oil,Healthy Lower Fat Mexican  Casserole,foodcom:376072,black bean; chili bean; lean ground turkey; low-fat monterey jack cheese; mushroom; olive oil; onion; zucchini
+c014,random,mexican,baking powder,flour tortillas diaz,foodcom:101601,baking powder; flour; salt; vegetable oil; warm water
+c015,random,mexican,red kidney bean,Chicken Nacho Soup,foodcom:436273,chicken broth; onion; pinto bean; red kidney bean; rotel tomato; tomato
+c016,random,mexican,red capsicum,basic bean enchiladas,foodcom:123783,bean; corn kernel; fat-free refried bean; kidney bean; low-fat cheese; onion; red capsicum; spice; tomato sauce; tortilla; vegetarian sausage
+c017,random,italian,rigatoni pasta,rigatoni with beef and eggplant  aubergine,foodcom:69922,balsamic vinegar; chicken broth; eggplant; garlic; lean ground beef; olive oil; onion; parsley; red pepper flake; rigatoni pasta; salt; thyme; tomato puree; white mushroom
+c018,random,italian,bread flour,basic italian bread by emeril lagasse,foodcom:494765,bread flour; cake yeast; dark brown sugar; egg white; olive oil; salt; sesame seed; water
+c019,random,italian,onion,skillet zucchini with italian cheeses,foodcom:37251,dried oregano; garlic salt; olive oil; onion; parmesan cheese; provolone cheese; red pepper flake; tomato sauce; zucchini
+c020,random,italian,ground pork,kittencal s italian wedding soup,foodcom:317729,chicken broth; dry breadcrumb; egg; escarole; extra lean ground beef; garlic; green onion; ground black pepper; ground pork; lemon zest; orzo pasta; parmesan cheese; parsley; seasoning salt
+c021,random,indian,mustard seed,Indian Chickpea Curry,foodcom:534533,brown sugar; chickpea; coriander; fenugreek leaf; garam masala; garlic; ginger; ground cayenne pepper; ground coriander; ground cumin; mustard seed; tomato; turmeric; yellow onion
+c022,random,indian,egg,Easy Naan,foodcom:408527,baking powder; egg; fast rising yeast; flour; milk; water
+c023,random,indian,olive oil,Chapatis With Salt and Spice,foodcom:115290,black peppercorn; cilantro; cumin seed; olive oil; salt; warm water
+c024,random,indian,garlic,green peas pulao,foodcom:103590,cinnamon stick; clove; dried red chili; frozen green pea; garlic; ghee; ginger; green cardamom; onion; rice; salt
+c025,random,southern_us,garlic,barbecued shrimp,foodcom:74737,beer; black pepper; butter; dried oregano leaf; dried rosemary leaf; dried thyme leaf; garlic; ground red pepper; red pepper flake; salt; shrimp; shrimp stock; unsalted butter; worcestershire sauce
+c026,random,southern_us,chicken broth,elswet s rosemary rice,foodcom:106102,chicken broth; dried parsley flake; garlic; green onion; ground red pepper; ground rosemary; gumbo file; salt; virgin olive oil; white rice; white wine vinegar
+c027,random,southern_us,sugar,a w coney island hot dog sauce,foodcom:29015,celery seed; chili powder; cider vinegar; hamburger; onion; pepper; salt; sugar; tomato paste; tomato puree
+c028,random,southern_us,red kidney bean,southern cornbread salad,foodcom:301263,corn niblet; cornbread; green bell pepper; parsley; ranch dressing; red kidney bean; sharp cheddar cheese; tomato; vidalia onion
+c029,random,greek,lemon,grilled artichokes,foodcom:15572,baby artichoke; black pepper; coarse salt; extra virgin olive oil; lemon
+c030,random,greek,flour,New Year's Bread/Vasilopita,foodcom:50238,baking powder; butter; cognac; egg; flour; orange; salt; sugar
+c031,random,greek,plain yogurt,Tzatziki Sauce,foodcom:303534,cucumber; garlic; kosher salt; mint leaf; olive oil; plain yogurt; red wine vinegar
+c032,random,greek,english cucumber,greek village salad  nick and marina makris horiatiki salad,foodcom:305776,black greek olive; english cucumber; extra virgin olive oil; feta cheese; green pepper; italian parsley; red onion; salt; tomato
+c033,random,chinese,soy sauce,chicken   cashew nuts,foodcom:192865,boneless skinless chicken breast; carrot; cashew nut; cornstarch; dried chinese mushroom; dry mustard; garlic; onion; oyster sauce; peanut oil; red bell pepper; sesame oil; shaoxing wine; soy sauce; sugar
+c034,random,chinese,dry sherry,Jiaozi (Chinese Potstickers or Gyoza),foodcom:348413,black vinegar; cornstarch; dark soy sauce; dry sherry; ginger; green onion; low sodium soy sauce; napa cabbage; oyster sauce; sugar; water; white pepper
+c035,random,chinese,garlic,Szechuan Dan Dan Noodles,foodcom:335430,chunky peanut butter; garlic; green onion; soy sauce; spinach; sugar; szechuan peppercorn; vinegar; watercress
+c036,random,chinese,shrimp,honey orange stir fry shrimp,foodcom:274793,cider vinegar; cooked rice; cornstarch; garlic; gingerroot; green onion; honey; orange rind; shrimp; snow pea; soy sauce; sweet red pepper; vegetable oil
+c037,random,cajun_creole,potato,Brennan's Shrimp Clemenceau,foodcom:468012,bay leaf; butter; cayenne; garlic; green pea; mushroom; parsley; potato; salt; shrimp; thyme; water
+c038,random,cajun_creole,parsley,Remoulade Sauce a La New Orleans,foodcom:502788,caper; celery; chili powder; chili sauce; creole mustard; garlic; green olive; ground black pepper; lemon juice; mayonnaise; olive oil; parsley; salt; scallion; worcestershire sauce
+c039,random,cajun_creole,mushroom,Cajun Creole Sauce,foodcom:314625,chili sauce; green pepper; lemon; mushroom; worcestershire sauce
+c040,random,cajun_creole,garlic,Cajun-Seared Portabella Fillets With Avocado Cream (Oprah),foodcom:305925,avocado; black pepper; cayenne pepper; dried oregano leaf; dried thyme; extra virgin olive oil; garlic; garlic powder; lime; onion powder; paprika; portabella mushroom; sea salt; vegan mayonnaise
+c041,random,british,brandy,Traditional Fruity and Spiced Bread Pudding - With Brandy!,foodcom:205999,brandy; butter; currant; demerara sugar; egg; lemon; milk; mixed spice; nutmeg; orange; raisin; soft brown sugar
+c042,random,british,corn,Jennifer's Shepherd's Pie,foodcom:333993,celery rib; corn; egg; garlic; garlic powder; marjoram; mashed potato; milk; onion
+c043,random,british,brown sugar,Podgy Porridge,foodcom:246637,brown sugar; full-fat milk; golden syrup; ground cinnamon; milk; porridge oat; salt
+c044,random,british,almond,sherried onion and almond soup with saffron,foodcom:123707,almond; blanched almond; butter; dry sherry; garlic; parsley; saffron strand; salt ground black pepper; vegetable stock; yellow onion
+c045,random,thai,red pepper flake,Thai Chicken with Basil,foodcom:33816,basil; fish sauce; garlic; ground ginger; lime; plain nonfat yogurt; red pepper flake; skinless chicken thigh; soy sauce; steamed rice
+c046,random,thai,green onion,Pad Thai (Thai Stir-Fried Noodles),foodcom:75996,bean sprout; black pepper; boneless skinless chicken breast; brown sugar; cilantro; egg; fish sauce; garlic; green onion; lime juice; oyster sauce; roasted peanut; shallot; soy sauce; white vinegar
+c047,random,thai,coconut milk,Red Curry With Chicken and Eggplant,foodcom:313918,chicken meat; coconut milk; kaffir lime leaf; thai basil; thai fish sauce; thai red curry paste; water
+c048,random,thai,sweet potato,Mashed Thai Red Curry Sweet Potatoes,foodcom:260282,coarse salt; coconut milk; maple syrup; sweet potato; thai red curry paste; unsalted butter
+c049,random,french,bread,french toast from alton brown,foodcom:351092,bread; butter; egg; half-and-half; honey; salt
+c050,random,french,half-and-half,mini leek tarts,foodcom:434450,butter; egg; half-and-half; leek; puff pastry; salt pepper; swiss cheese
+c051,random,french,garlic,herb mustard roast potatoes,foodcom:100083,dijon mustard; garlic; herbe de provence; olive oil; red potato
+c052,random,french,sour cream,chipotle quiche lorraine,foodcom:50567,avocado; bacon; black pepper; cayenne; chipotle chile in adobo; cilantro; egg; half-and-half; nutmeg; pie crust; salt; sour cream
+c053,random,spanish,white wine,Meat Stuffed Red Peppers (Pimientos Rellenos De Carne),foodcom:483326,beef broth; egg; garlic; italian parsley; lean ground beef; milk; olive oil; salt; wheat flour; white wine; yellow onion
+c054,random,spanish,fontina cheese,Chorizo Lasagna,foodcom:413177,black pepper; fontina cheese; mascarpone; mozzarella cheese; parmesan cheese; sage leaf
+c055,random,spanish,potato,Spanish Tortilla,foodcom:57737,coarse salt; egg; olive oil; onion; potato
+c056,random,spanish,egg,Chicken Covered With Walnuts and Saffron,foodcom:340259,chicken; cilantro; cinnamon; egg; garlic; ground black pepper; ground coriander; ground cumin; onion; powdered saffron; salt; soy sauce; vinegar; walnut; water
+c057,random,japanese,mirin,gyoza or pot sticker dipping sauce,foodcom:171414,black vinegar; coriander; gingerroot; green onion; mirin; soy sauce
+c058,random,japanese,vegetable oil,katsu don  pork cutlet donburi,foodcom:24280,boneless pork chop; breadcrumb; broth; egg; flour; green pea; mirin; rice; salt pepper; soy sauce; sugar; vegetable oil
+c059,random,japanese,smoked salmon,low carb riceless maki sushi rolls,foodcom:288254,carrot; cauliflower; mirin; nori; smoked salmon; toasted sesame oil; toasted sesame seed; zucchini
+c060,random,japanese,cornstarch,tempura prawns,foodcom:306883,all-purpose flour; baking soda; cornstarch; egg yolk; oil; prawn; salt pepper; soda water

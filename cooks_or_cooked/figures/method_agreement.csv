@@ -1,0 +1,7 @@
+,assoc_rules_context,word2vec,word2vec_cuisine,w2v_contextual,lm_only,lm_rerank
+assoc_rules_context,1.0,0.055,0.015,0.055,0.045,0.087
+word2vec,0.055,1.0,0.046,0.425,0.102,0.467
+word2vec_cuisine,0.015,0.046,1.0,0.037,0.033,0.04
+w2v_contextual,0.055,0.425,0.037,1.0,0.088,0.333
+lm_only,0.045,0.102,0.033,0.088,1.0,0.238
+lm_rerank,0.087,0.467,0.04,0.333,0.238,1.0
